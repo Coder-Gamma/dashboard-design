@@ -32,7 +32,7 @@ export default function Sidebar() {
           <h1 className="text-[18px] leading-7 font-extrabold tracking-[-0.45px] text-[#0F172A]">
             The Artisan
           </h1>
-          <p className="text-[12px] font-normal uppercase leading-4 tracking-[1.2px] text-[# 64748B]">
+          <p className="text-[12px] font-normal uppercase leading-4 tracking-[1.2px] text-[#64748B]">
             Creative Studio
           </p>
         </div>
